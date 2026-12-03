@@ -1067,6 +1067,279 @@ export const ARTICLES: Article[] = [
       { type: 'cta', label: 'Book a Chinook trip with Ryan', href: '/contact' },
     ],
   },
+  {
+    slug: 'oregon-washington-fishing-license-columbia-river',
+    title: 'Oregon or Washington License for Columbia River Fishing?',
+    excerpt:
+      'Fishing the Columbia between Oregon and Washington? Here is the real license rule for guests on a guided fishing trip, straight from state regulations.',
+    category: 'Trip Prep',
+    date: '2026-12-03',
+    readMins: 5,
+    image: '/articles/oregon-washington-fishing-license-columbia-river/cover.webp',
+    imageAlt:
+      'Catching Chrome Guide Service cover graphic asking Oregon or Washington license, with a sunrise photo of guide boats on the Columbia River',
+    body: [
+      {
+        type: 'p',
+        text: `Booking a Columbia River trip usually brings up one practical question before bait ever gets wet: which state's fishing license do you actually need, Oregon, Washington, or both? The river forms the state line for a little over 300 miles, and the rule is not quite as simple as picking whichever side you launched from.`,
+      },
+      {
+        type: 'p',
+        text: `Here is the real Oregon Washington fishing license Columbia River rule, straight from each state's own fish and wildlife agency, and what it means before a trip with Catching Chrome Guide Service.`,
+      },
+      { type: 'h2', text: 'One License Usually Covers the Boat' },
+      {
+        type: 'p',
+        text: `Oregon and Washington have run a reciprocity agreement for the Columbia River's shared water for decades. [Washington's own regulators put the baseline simply](https://wdfw.wa.gov/node/119968): a valid Washington or Oregon fishing license covers an angler on the river's shared waters, while a Washington-specific license is required for fisheries above the Washington-Oregon border and on Washington's portion of the Snake River and its tributaries.`,
+      },
+      {
+        type: 'p',
+        text: `Oregon's version of the rule works the same direction. [Its own reciprocity rule](https://secure.sos.state.or.us/oard/view.action?ruleNumber=635-023-0085) makes a valid Oregon license lawful to take fish from all Columbia River waters where the river forms the state boundary, and separately allows anyone landing fish in Oregon to satisfy the license requirement with either a valid Oregon license or a resident Washington license.`,
+      },
+      {
+        type: 'p',
+        text: `The practical result for a guided trip: fishing from a boat on the Columbia's shared water is normally covered by a valid license from either state. That rule stops at the Columbia, though. The fine print also changes with residency and with fishing from the bank instead of the boat, since [Washington's rule requires a Washington license to fish from its shore](https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-220%20%20CHAPTER/WAC%20220%20-220%20-150.htm).`,
+      },
+      {
+        type: 'img',
+        src: '/articles/oregon-washington-fishing-license-columbia-river/reciprocity-boat-vs-shore.webp',
+        alt: 'Diagram of Columbia River fishing license reciprocity: the Washington shore needs a Washington license, a boat on the shared water is covered by either state\'s license, and landing fish in Oregon takes an Oregon license or a resident Washington license',
+        width: 1456,
+        height: 819,
+        graphic: true,
+      },
+      { type: 'h2', text: 'Two States, Two Separate Endorsements' },
+      {
+        type: 'p',
+        text: `A base license covers the water. It does not cover a second requirement tied to the species you are after, and both states currently charge for one.`,
+      },
+      {
+        type: 'p',
+        text: `Oregon's Columbia River Basin Endorsement (CRBE). Every Oregon-licensed angler fishing for salmon, steelhead, or sturgeon anywhere in the Columbia River Basin needs this endorsement, whether the trip is catch-and-release or keeping fish. It runs $9.75 a year on top of a license and Combined Angling Tag, and [the legislature extended its current authorization through January 2032](https://myodfw.com/articles/who-needs-columbia-river-basin-endorsement).`,
+      },
+      {
+        type: 'p',
+        text: `Washington's Columbia River Salmon and Steelhead Endorsement (CRSSE). Washington dropped this requirement back in 2019, then [House Bill 2003 brought it back starting January 1, 2026](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2003.sl.pdf), and its current authorization runs through [January 2028](https://lawfilesext.leg.wa.gov/Law/WSR/2026/06/26-06-069.htm). Anglers 15 and older with a Washington license need it to fish for salmon or steelhead on more than 50 rivers, lakes, and other waters across the Columbia and its Washington tributaries. It does not apply to sturgeon, so a Washington-licensed guest booking a sturgeon-only trip can skip it.`,
+      },
+      {
+        type: 'p',
+        text: `Most licenses do not include these endorsements automatically. One exception: since January 1, 2026, Washington's all-in-one Fish Washington license includes the CRSSE. It is worth confirming what your license covers before a trip.`,
+      },
+      {
+        type: 'img',
+        src: '/articles/oregon-washington-fishing-license-columbia-river/crbe-vs-crsse.webp',
+        alt: 'Side by side comparison of Oregon\'s Columbia River Basin Endorsement and Washington\'s Columbia River Salmon and Steelhead Endorsement, showing who needs each, species, waters and dates',
+        width: 1456,
+        height: 819,
+        graphic: true,
+      },
+      { type: 'h2', text: 'What This Means for a Trip With Catching Chrome' },
+      {
+        type: 'p',
+        text: `Catching Chrome's sturgeon trips run on the Columbia River. Its fall Chinook trips fish the Columbia along with Oregon coastal rivers such as the Rogue, Umpqua, Wilson, Trask, Nestucca, and Nehalem. Its winter steelhead trips run on Oregon coastal tributaries. That split matters, because the shared-water rule only covers the Columbia:`,
+      },
+      {
+        type: 'ul',
+        items: [
+          `On the Columbia, a license from either state works. For a sturgeon trip or a fall Chinook day on the Columbia, bring whichever valid Oregon or Washington license you already hold.`,
+          `On Oregon's coastal rivers, you need an Oregon license. Winter steelhead trips and fall Chinook days on the coastal rivers are Oregon water. Anglers 18 and older need a full Oregon fishing license, anglers 12 to 17 need Oregon's $10 Youth License, and kids under 12 fish free.`,
+          `Add the endorsement when the trip is on the Columbia. An Oregon-licensed guest needs the CRBE there for salmon, steelhead, or sturgeon. A Washington-licensed guest needs the CRSSE for salmon or steelhead, but not for sturgeon.`,
+        ],
+      },
+      {
+        type: 'img',
+        src: '/articles/oregon-washington-fishing-license-columbia-river/license-by-trip.webp',
+        alt: 'Schematic map of the Columbia River and Oregon coastal rivers beside a table showing which Oregon or Washington fishing license and Columbia River endorsement each Catching Chrome trip needs',
+        width: 1456,
+        height: 819,
+        graphic: true,
+      },
+      { type: 'h2', text: 'Getting Licensed Before You Book' },
+      {
+        type: 'p',
+        text: `Both states sell their licenses and endorsements online and through licensed dealers, so there is no reason to show up and guess. Oregon anglers can buy a license and the CRBE through [ODFW's online licensing system](https://myodfw.com/articles/how-buy-fishing-license) or an ODFW license vendor, and Washington anglers can do the same through WDFW's licensing site, its mobile app, or a license dealer. If you are not sure where to start, Captain Ryan can point you to the nearest vendor or the online portal and confirm exactly what a specific trip needs when you call to book.`,
+      },
+      {
+        type: 'img',
+        src: '/articles/oregon-washington-fishing-license-columbia-river/getting-licensed.webp',
+        alt: 'Four steps to getting licensed before a guided Columbia River or Oregon coastal river fishing trip',
+        width: 1456,
+        height: 819,
+        graphic: true,
+      },
+      {
+        type: 'p',
+        text: `None of this has to be sorted out alone. Catching Chrome Guide Service books guided [fall Chinook](/fall-chinook), [winter steelhead](/winter-steelhead), and [sturgeon](/sturgeon) trips on the Columbia River and Oregon's coastal rivers, and Captain Ryan can tell you exactly which license and endorsement your trip needs when you reach out. Call or text (503) 936-9090, or send a message through the [contact page](/contact), to lock in a date.`,
+      },
+      {
+        type: 'faq',
+        items: [
+          {
+            q: `Do I need both an Oregon and a Washington license to fish the Columbia?`,
+            a: `Not for a boat trip on the Columbia. The two states' reciprocity rule generally lets a valid license from either state cover you on the river's shared water. It does not reach Oregon's coastal rivers, which need an Oregon license, and fishing from the Washington shore needs a Washington license.`,
+          },
+          {
+            q: `What is the Columbia River Basin Endorsement, and do I need it?`,
+            a: `It is an Oregon requirement on top of an Oregon license for anyone fishing salmon, steelhead, or sturgeon anywhere in the Columbia River Basin, catch-and-release included. If you are holding an Oregon license for a Catching Chrome trip targeting those species, you need it.`,
+          },
+          {
+            q: `Is Washington's Columbia River endorsement new?`,
+            a: `It is new again. Washington dropped the requirement in 2019, and the state legislature brought it back starting January 1, 2026. Anglers 15 and older fishing for salmon or steelhead on the Columbia or many of its Washington tributaries on a Washington license need it once more.`,
+          },
+          {
+            q: `Does the endorsement apply on a sturgeon trip?`,
+            a: `Only for Oregon-licensed guests. Washington's endorsement covers salmon and steelhead, not sturgeon. Oregon's Columbia River Basin Endorsement does cover sturgeon, so an Oregon-licensed guest on a sturgeon charter still needs it.`,
+          },
+        ],
+      },
+      { type: 'cta', label: 'Book a trip with Ryan', href: '/contact' },
+    ],
+  },
+  {
+    slug: 'team-building-fishing-trip-oregon',
+    title: 'Team Building Fishing Trip in Oregon: Skip the Escape Room',
+    metaDescription:
+      'Planning a team building fishing trip in Oregon? Explore guided Columbia River fishing, group planning tips, seasonal options, and how to book with Catching Chrome.',
+    excerpt:
+      'Planning a team building fishing trip in Oregon? Guided Columbia River fishing, group planning tips, seasonal options, and how to book with Catching Chrome.',
+    category: 'Trip Prep',
+    date: '2026-12-03',
+    readMins: 5,
+    image: '/articles/team-building-fishing-trip-oregon/learn-together.webp',
+    imageAlt:
+      'One team, one shared goal: a group of anglers on a guided fishing boat netting a fish together, with learn together, take turns and help each other',
+    body: [
+      {
+        type: 'p',
+        text: `A team building fishing trip in Oregon offers a day outside, a shared activity, and time to connect beyond the usual work setting. With Catching Chrome Guide Service, your group can learn a new skill, work toward a common goal, and enjoy the Columbia River without another meeting agenda.`,
+      },
+      { type: 'h2', text: 'Why Fishing Can Be a Different Team-Building Experience' },
+      {
+        type: 'p',
+        text: `A fishing boat gives a group a shared activity and a clear focus. People who spend their workdays in different roles can learn alongside one another, take turns, and help with practical tasks.`,
+      },
+      {
+        type: 'p',
+        text: `A first-time angler might land a fish while a more experienced teammate helps with the net. Someone else might watch the rods or encourage a colleague who is still learning. The activity creates opportunities for people to contribute in ways that have little to do with their job titles.`,
+      },
+      {
+        type: 'p',
+        text: `A fishing trip does not automatically improve teamwork. Its value is in giving colleagues time to interact in a different setting, with a shared experience rather than a work agenda.`,
+      },
+      {
+        type: 'p',
+        text: `No one needs to arrive as an expert. Captain Ryan is a U.S. Coast Guard-certified captain with more than 40 years of fishing experience, and he is trained in first aid and CPR. He is described as patient with beginners, an advantage for groups with mixed experience levels.`,
+      },
+      { type: 'h2', text: 'What Research Says About Time in Nature' },
+      {
+        type: 'p',
+        text: `Research on nature does not prove that a fishing trip will improve team performance, but it offers a reason to make time outdoors part of an offsite.`,
+      },
+      {
+        type: 'p',
+        text: `McKinsey's article, [(Extremely) out of office](https://www.mckinsey.com/capabilities/people-and-organization/our-insights/extremely-out-of-office-let-nature-boost-your-teams-creativity-and-performance), discusses psychologists Stephen and Rachel Kaplan's attention-restoration research, which suggests natural settings can help replenish focused attention. It also describes a 2012 University of Utah study: hikers spent three days in nature without technology, and half showed a significant improvement on a creativity and problem-solving task.`,
+      },
+      {
+        type: 'p',
+        text: `That was a three-day hiking experience, not a one-day fishing trip. Treat it as a reason to unplug, not a promise about what your team will experience. Agree on a phone-use plan before leaving the dock, while keeping phones available for safety and necessary communication.`,
+      },
+      { type: 'h2', text: 'What a Guided Team Fishing Day Looks Like' },
+      {
+        type: 'p',
+        text: `Catching Chrome provides rods, reels, tackle, bait, and safety gear. The guide also cleans and bags your catch.`,
+      },
+      {
+        type: 'p',
+        text: `Bring a valid fishing license for each angler and any required tags or endorsements, weather-appropriate clothing, food, drinks, and personal essentials.`,
+      },
+      {
+        type: 'p',
+        text: `Boat capacity matters. The 22-foot River Wild Sled fishes up to four anglers, while the 18-foot Clackacraft is suited to three. Larger groups may be split across boats, so share your headcount early. If your team includes first-timers or children, mention that when you inquire.`,
+      },
+      {
+        type: 'img',
+        src: '/articles/team-building-fishing-trip-oregon/what-the-day-includes.webp',
+        alt: 'The River Wild Sled, a 22-foot boat for up to 4 anglers, and the Clackacraft, an 18-foot boat suited to 3 anglers; larger groups may be split across boats',
+        width: 1672,
+        height: 941,
+        graphic: true,
+      },
+      { type: 'h2', text: 'Choose a Season That Fits Your Team' },
+      {
+        type: 'p',
+        text: `Catching Chrome lists several seasonal options:`,
+      },
+      {
+        type: 'ul',
+        items: [
+          `American shad (mid-May to mid-June): Light-gear fishing described as beginner-friendly.`,
+          `Sturgeon (May to July): A powerful fishery for a more physical challenge.`,
+          `Fall Chinook (August to October): See the [fall Chinook guide](/articles/oregon-fall-chinook-salmon-fishing-guide).`,
+          `Spring Chinook (mid-March to mid-June): Compare seasons in [Spring vs. Fall Chinook](/articles/spring-vs-fall-chinook-oregon).`,
+          `Winter steelhead (December to April): A colder, wetter outing on coastal tributaries.`,
+          `Dungeness crab: A hands-on trip involving crab pots.`,
+        ],
+      },
+      {
+        type: 'p',
+        text: `These are typical windows, not guarantees of an open fishery. Runs, regulations, and river conditions change. Ask Captain Ryan what is available and appropriate for your date. See the [October Columbia River fishing report](/articles/columbia-river-fishing-report-october) for an example.`,
+      },
+      {
+        type: 'img',
+        src: '/articles/team-building-fishing-trip-oregon/when-to-plan.webp',
+        alt: 'When to plan your Oregon fishing trip: American shad mid-May to mid-June, sturgeon May to July, fall Chinook August to October, spring Chinook mid-March to mid-June, winter steelhead December to April, Dungeness crab availability varies',
+        width: 1672,
+        height: 941,
+        graphic: true,
+      },
+      { type: 'h2', text: 'How to Plan Your Team Fishing Trip' },
+      {
+        type: 'ul',
+        items: [
+          `Choose a date window and confirm the headcount. Share the number of anglers, ages, and experience levels.`,
+          `Confirm licenses and regulations. Requirements depend on the water and fishery; check before buying.`,
+          `Set phone expectations. Agree on a reasonable plan that allows a break from work notifications while keeping phones accessible for safety.`,
+          `Dress for the conditions. Bring layers, polarized sunglasses, a hat, sunscreen, non-slip footwear, and rain gear when needed. Use the [packing checklist](/articles/what-to-bring-guided-fishing-trip-oregon).`,
+          `Confirm booking and weather terms. Ask about the deposit, balance due date, and what happens if conditions make the trip unsafe. The captain makes weather and river-safety decisions.`,
+        ],
+      },
+      { type: 'h2', text: 'Plan Your Team\'s Day on the Water' },
+      {
+        type: 'p',
+        text: `If your next team outing could use fresh air, a shared challenge, and a break from the usual routine, a [guided fishing trip](/contact) may be a welcome change.`,
+      },
+      {
+        type: 'p',
+        text: `Tell Captain Ryan your preferred dates, group size, and experience levels. Call (503) 936-9090 or [contact Catching Chrome](/commercial). You can also review [trip options](/excursions) and [pricing](/pricing).`,
+      },
+      {
+        type: 'p',
+        text: `A good team day needs less agenda and more room for everyone to take part.`,
+      },
+      {
+        type: 'faq',
+        items: [
+          {
+            q: `Does our team need fishing experience?`,
+            a: `No. Equipment is provided, and Captain Ryan works with beginners. Share your group's experience levels when you inquire.`,
+          },
+          {
+            q: `How many people can come?`,
+            a: `The River Wild Sled fishes up to four anglers and the Clackacraft is suited to three. Larger groups may be split across boats; confirm the arrangement when booking.`,
+          },
+          {
+            q: `Is a catch guaranteed?`,
+            a: `No. Fishing conditions and results vary. The guide helps your group fish safely and makes decisions based on conditions, but cannot promise a catch.`,
+          },
+          {
+            q: `What happens if the weather is bad?`,
+            a: `The captain makes the call based on weather and river safety. Confirm the current cancellation, rescheduling, and weather policy before booking.`,
+          },
+        ],
+      },
+      { type: 'cta', label: 'Plan a team trip with Ryan', href: '/commercial' },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
