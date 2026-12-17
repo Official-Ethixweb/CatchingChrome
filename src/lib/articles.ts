@@ -1142,7 +1142,7 @@ export const ARTICLES: Article[] = [
         type: 'ul',
         items: [
           `On the Columbia, a license from either state works. For a sturgeon trip or a fall Chinook day on the Columbia, bring whichever valid Oregon or Washington license you already hold.`,
-          `On Oregon's coastal rivers, you need an Oregon license. Winter steelhead trips and fall Chinook days on the coastal rivers are Oregon water. Anglers 18 and older need a full Oregon fishing license, anglers 12 to 17 need Oregon's $10 Youth License, and kids under 12 fish free.`,
+          `On Oregon's coastal rivers, you need an Oregon license. Winter steelhead trips and fall Chinook days on the coastal rivers are Oregon water. Anglers 18 and older need a full Oregon fishing license, anglers 12 to 17 need Oregon's $10 Youth License, and kids 11 and under need a [free Youth Angling License and a Juvenile Combined Angling Tag](https://www.dfw.state.or.us/resources/licenses_regs/youth.asp) for salmon and steelhead.`,
           `Add the endorsement when the trip is on the Columbia. An Oregon-licensed guest needs the CRBE there for salmon, steelhead, or sturgeon. A Washington-licensed guest needs the CRSSE for salmon or steelhead, but not for sturgeon.`,
         ],
       },
