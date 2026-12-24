@@ -1874,7 +1874,7 @@ export const ARTICLES: Article[] = [
       },
       { type: 'h2', text: "Most Columbia River sturgeon fishing is catch and release" },
       { type: 'p', text: "This is the single biggest thing to understand before booking, and it is worth being plain about it." },
-      { type: 'p', text: "Retention of sturgeon on the Columbia River mainstem and reservoirs, from Buoy 10 up to McNary Dam, is closed under [ODFW's current regulation update](https://myodfw.com/articles/regulation-updates). Catch and release is still open, and that is what guided trips are built around. Retention seasons are set by the states each year and are tightly controlled, so ask what applies to your dates when you book." },
+      { type: 'p', text: "Retention of sturgeon on the Columbia River mainstem, from Buoy 10 up to McNary Dam, is closed with 1 exception under [ODFW's current regulation update](https://myodfw.com/articles/regulation-updates). The exception is the John Day Pool, between John Day Dam and McNary Dam. It opens from February 1 to March 31, 2027, or until the quota is met, which is before our season starts in May. Catch-and-release is still open, and that is what guided trips are built around. Retention seasons are set by the states each year and are tightly controlled, so ask what applies to your dates when you book." },
       { type: 'p', text: "Two handling rules follow from that, and both are regulations rather than etiquette:" },
       {
         type: 'ul',
@@ -1886,7 +1886,7 @@ export const ARTICLES: Article[] = [
       {
         type: 'img',
         src: "/articles/columbia-river-sturgeon-fishing-trip/sturgeon-rules.webp",
-        alt: "Three Oregon sturgeon rules: retention closed from Buoy 10 to McNary Dam, fish over 54 inches fork length stay in the water, and released sturgeon go back immediately",
+        alt: "Three Oregon sturgeon rules: retention closed except in the John Day Pool from February 1 to March 31, 2027, fish over 54 inches fork length stay in the water, and released sturgeon go back immediately",
         width: 1600,
         height: 900,
         graphic: true,
@@ -1909,7 +1909,7 @@ export const ARTICLES: Article[] = [
       {
         type: 'faq',
         items: [
-          { q: "Can I keep a Columbia River sturgeon?", a: "Not right now. Retention on the Columbia mainstem from Buoy 10 to McNary Dam is closed under ODFW's current regulations, so guided trips run catch and release. Retention seasons are set annually, so ask about your dates." },
+          { q: "Can I keep a Columbia River sturgeon?", a: "Not during our May through July season, under the rules listed now. ODFW lists 1 opening for 2027: the John Day Pool, from February 1 to March 31 or until the quota is met. Retention is closed on the rest of the mainstem, so guided trips run catch and release. Seasons are set annually, so ask about your dates." },
           { q: "How long does a sturgeon fight last?", a: "Longer than a salmon fight, and it depends on the fish. A large one can take many minutes of steady pressure, and the boat may need to come off the anchor to follow it." },
           { q: "Is a sturgeon trip good for a first-time angler?", a: "Yes, because the rod work is simple. The honest caveat is patience: there are quiet stretches between bites, and the fight itself is physical." },
           { q: "Why can't we lift the big ones out for a photo?", a: "Sturgeon over 54 inches in fork length cannot be removed from the water at all under Oregon rules. The photo gets taken with the fish in the water next to the boat." },
@@ -2038,6 +2038,214 @@ export const ARTICLES: Article[] = [
       { type: 'h2', text: "Get a quote for your group" },
       { type: 'p', text: "Catching Chrome Guide Service runs guided trips out of the Portland area, St. Helens, Scappoose, Rainier, Hood River, and Garibaldi, across the Columbia River Gorge and Oregon's coastal rivers. If you are planning a team day, a client trip, or a big private party, send Captain Ryan your headcount and dates through the [group charter page](/commercial) or the [contact page](/contact). You can also call (503) 936-9090." },
       { type: 'cta', label: 'Request a group quote', href: '/commercial' },
+    ],
+  },
+  {
+    slug: "columbia-river-shad-run",
+    title: "Columbia River Shad Run: Oregon's Most Underrated Trip",
+    seoTitle: "Columbia River Shad Run | Catching Chrome",
+    metaDescription: "Planning a first fishing trip? The Columbia River shad run brings light rods and steady action each spring. Here is when it peaks and what a guest needs.",
+    excerpt: "When the Columbia River shad run peaks, how the anchored fishing works, why it suits kids and first-timers, and the license each guest needs.",
+    category: "Trip Prep",
+    date: "2026-12-24",
+    readMins: 6,
+    image: "/Gallery/opt/rsw_1280h_960-5-full.webp",
+    imageAlt: "A family with a young child aboard a Catching Chrome guide boat, rods out on the river",
+    body: [
+      {
+        type: "p",
+        text: "Picking a first fishing trip for someone is harder than it looks. [Spring Chinook](/articles/spring-vs-fall-chinook-oregon) days can be slow. [Winter steelhead](/articles/oregon-winter-steelhead-fishing-guide) takes real technique, often in cold rain. If your guest is 8 years old, or an adult who hates sitting still, a long quiet morning can put them off fishing.",
+      },
+      {
+        type: "p",
+        text: "The Columbia River shad run is a good answer. Catching Chrome calls it [the most underrated fishery in Oregon](/american-shad). Each spring, American shad push up the river by the millions. Once a boat finds a school, the bites can keep coming. This guide covers when the run happens and how the fishing works. It also covers the paperwork, and when shad is the wrong trip to book.",
+      },
+      {
+        type: "img",
+        src: "/articles/columbia-river-shad-run/cover.webp",
+        alt: "Cover graphic for the Columbia River shad run, showing a school of American shad and 3 key facts: mid May to mid June, light tackle, kids and first-timers",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "What kind of fish is an American shad?",
+      },
+      {
+        type: "p",
+        text: "Shad are the largest member of the herring family. They are bony, with [silver sides and a row of dark spots](https://wdfw.wa.gov/species-habitats/species/alosa-sapidissima). [ODFW lists them at 3 to 5 pounds](https://myodfw.com/articles/shad-fishers-delight), and a big one is 6 pounds.",
+      },
+      {
+        type: "p",
+        text: "Like salmon, shad live in the ocean and come back to fresh water to spawn. Unlike salmon, they are not from here. Shad from the Atlantic coast were [planted in California's Sacramento River in 1871](https://nwcouncil.org/history/Shad), and about 5 years later people were catching them in the Columbia.",
+      },
+      {
+        type: "h2",
+        text: "How big does the Columbia River shad run get?",
+      },
+      {
+        type: "p",
+        text: "The run is counted in millions of fish. A [2026 joint staff report from Oregon and Washington](https://dfw.state.or.us/fish/OSCRP/CRM/reports/26_reports/2026%20OR_WA%20Spring%20Joint%20Staff%20Report.pdf#page=32) puts it at just over 1 million in 2011 and at a record of more than 7 million in 2019. The 2025 run, the latest in the report, was at least 3.6 million.",
+      },
+      {
+        type: "img",
+        src: "/articles/columbia-river-shad-run/run-size.webp",
+        alt: "Bar chart of Columbia River shad run size: over 7 million fish in the 2019 record year and at least 3.6 million in 2025",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "What does that mean for your day? The [Northwest Power and Conservation Council](https://nwcouncil.org/history/Shad) says catches of 20 to 30 shad a day are not unusual. That is a general figure for the river, not a promise for your trip.",
+      },
+      {
+        type: "h2",
+        text: "How shad fishing works from a boat",
+      },
+      {
+        type: "p",
+        text: "Shad swim upriver close to the bottom, in very narrow lines. The left side of a boat can be busy while the right side gets nothing, so position matters. [ODFW describes the usual method](https://myodfw.com/articles/shad-fishers-delight): anchor in about 20 feet of fairly swift current, then shift sideways until the bites start.",
+      },
+      {
+        type: "img",
+        src: "/articles/columbia-river-shad-run/anchored-shad-setup.webp",
+        alt: "Diagram of an anchored shad fishing setup, with a 3-way swivel, a 1 to 3 ounce sinker, 2 to 3 foot leaders and a shad dart near the river bottom",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "The gear is simple:",
+      },
+      {
+        type: "ul",
+        items: [
+          "A sinker of 1 to 3 ounces keeps everything down near the fish.",
+          "A 3-way swivel joins the main line, the sinker and the lure.",
+          "Leaders of 2 to 3 feet are short lines from the swivel to the sinker and the lure.",
+          "A shad dart, tiny spoon or small grub is the lure. A shad dart is a small weighted lure. The best color can change from day to day.",
+        ],
+      },
+      {
+        type: "p",
+        text: "On a Catching Chrome trip, the rods are rigged before you step on board. Captain Ryan works the boat until fish show on the sounder, the screen that shows what is under the hull. Then he keeps you on the school for as long as it bites. The [shad trip page](/american-shad) says the technique takes about 5 minutes to learn.",
+      },
+      {
+        type: "h2",
+        text: "Why shad suits kids and first-timers",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome says this is the trip it recommends most for children and first-time anglers. The reasons are practical:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Short waits. When a school is under the boat, there is not much time to get bored.",
+          "Light rods. Shad hit hard, but the spinning gear is light enough for small hands.",
+          "Milder weather. Late spring means no winter rain gear and no cold start before dawn. Pack sunscreen, because the sun is stronger than it feels.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tell Ryan the children's ages when you book so he can plan the day around them. Our [packing checklist](/articles/what-to-bring-guided-fishing-trip-oregon) covers snacks, spare clothes and sun protection. Still choosing between family trips? Read [whether a crab charter is good for kids](/articles/dungeness-crab-charter-good-for-kids).",
+      },
+      {
+        type: "h2",
+        text: "When to go, and what paperwork you need",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome runs shad trips from mid May to mid June. ODFW says shad start to show around Mother's Day and are usually tapering off by Independence Day. [Daily counts at Bonneville Dam peak in June](https://dfw.state.or.us/fish/OSCRP/CRM/reports/26_reports/2026%20OR_WA%20Spring%20Joint%20Staff%20Report.pdf#page=32). The best week moves each year with water temperature and flow, so call before you fix a date.",
+      },
+      {
+        type: "p",
+        text: "There is a closure just before the season. The [2027 Oregon Sport Fishing Regulations](https://www.eregulations.com/assets/docs/guides/27ORFW_LR_2026-12-01-173544_vgpp.pdf#page=75) close shad fishing from April 1 to May 15. The closed stretch runs from the Buoy 10 line, at the river mouth, up to Bonneville Dam. Rules can change during the year, so check [ODFW's regulation updates](https://myodfw.com/articles/regulation-updates) close to your trip.",
+      },
+      {
+        type: "img",
+        src: "/articles/columbia-river-shad-run/season-closure-license.webp",
+        alt: "Catching Chrome shad season from mid May to mid June, the April 1 to May 15 closure below Bonneville Dam, and the license rule for each age group",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "The license side is simpler than it is for salmon:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Guests 18 and older need an Oregon angling license. A [1 day angling and shellfish license](https://www.eregulations.com/assets/docs/guides/27ORFW_LR_2026-12-01-173544_vgpp.pdf#page=9) costs $29 in 2027.",
+          "Guests aged 12 to 17 need the [$10 Youth License](https://myodfw.com/articles/how-buy-oregon-fishing-license).",
+          "Children 11 and under do not need a license for a shad-only day. [Oregon's license rule starts at age 12](https://www.eregulations.com/oregon/fishing/license-information). At 11 and under, the [free youth license and paid tag](https://www.dfw.state.or.us/resources/licenses_regs/youth.asp) are only for salmon, steelhead, sturgeon and Pacific halibut.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The [Combined Angling Tag](https://www.eregulations.com/oregon/fishing/license-information) is for salmon, steelhead, sturgeon and Pacific halibut. The [Columbia River Basin Endorsement](https://myodfw.com/articles/who-needs-columbia-river-basin-endorsement) is for salmon, steelhead and sturgeon. A day spent only on shad needs neither. Add any of those fish to the trip and the rules change. Already hold a Washington license? [Our guide to Oregon and Washington licenses](/articles/oregon-washington-fishing-license-columbia-river) explains when it works.",
+      },
+      {
+        type: "h2",
+        text: "When shad is not the right trip",
+      },
+      {
+        type: "p",
+        text: "Look at another trip if:",
+      },
+      {
+        type: "ul",
+        items: [
+          "You want fillets for dinner. Shad are bony. They are good smoked and the roe (the eggs) is prized, but this is not a salmon dinner.",
+          "You want a very big fish. Look at [sturgeon](/articles/columbia-river-sturgeon-fishing-trip) or [fall Chinook](/fall-chinook) instead.",
+          "You can only travel in fall or winter. The shad run will be over. Our [full list of trips](/excursions) covers the other options.",
+        ],
+      },
+      {
+        type: "img",
+        src: "/articles/columbia-river-shad-run/is-shad-your-trip.webp",
+        alt: "Side by side guide to who should book a shad trip and who should pick another Oregon fishing trip",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "When is the best time to catch shad on the Columbia River?",
+            a: "Daily counts at Bonneville Dam peak in June, and Catching Chrome runs trips from mid May to mid June. Ask Captain Ryan which week looks best when you call.",
+          },
+          {
+            q: "Is there a limit on shad in Oregon?",
+            a: "No. Oregon sets no size limit and no daily limit on Columbia River shad. ODFW still asks people to keep only what they will use.",
+          },
+          {
+            q: "Do you have to keep the shad you catch?",
+            a: "No. Many guests fish for the action and let them go. If you keep some, they are cleaned and bagged before you leave the ramp. Some anglers save shad as bait for crab, halibut or sturgeon.",
+          },
+          {
+            q: "How much does a guided shad trip cost?",
+            a: "Shad trips are quoted per group, so there is no set rate on the pricing page. Call with your group size and dates. A $50 per person deposit holds the date, and you get a full refund if you cancel 14 or more days ahead.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Book your spot for the 2027 shad run",
+      },
+      {
+        type: "p",
+        text: "The season is only about 4 weeks long, so call early. Catching Chrome Guide Service launches from ramps in the Portland area, St. Helens, Rainier and Hood River. Your launch point is confirmed 1 to 2 days ahead, based on where the run is. See the [American shad trip details](/american-shad), send your group size and the children's ages through the [contact page](/contact), or call Captain Ryan at (503) 936-9090.",
+      },
     ],
   },
 ]
