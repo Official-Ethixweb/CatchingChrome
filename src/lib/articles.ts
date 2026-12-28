@@ -2248,6 +2248,223 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: "oregon-fishing-calendar-2027",
+    title: "Oregon Fishing Calendar 2027: Which Trip to Book and When",
+    seoTitle: "Oregon Fishing Calendar 2027 | Catching Chrome",
+    metaDescription: "This Oregon fishing calendar 2027 guide matches your free dates to the right trip, from winter steelhead to fall Chinook, and flags the closures to avoid.",
+    excerpt: "Match your free dates to the right Oregon trip in 2027, month by month, with the state closures to plan around and the license each guest needs.",
+    category: "Trip Prep",
+    date: "2026-12-28",
+    readMins: 7,
+    image: "/Gallery/opt/rsw_1280h_960-full.webp",
+    imageAlt: "An angler holding up a large salmon aboard a Catching Chrome guide boat on the river",
+    body: [
+      {
+        type: "p",
+        text: "You have a week off in May, or 1 free weekend in September, and you want to spend it fishing. The hard part is knowing what will be in the river on those dates. Pick the wrong month and the fish you had in mind may not be there.",
+      },
+      {
+        type: "p",
+        text: "This Oregon fishing calendar 2027 guide starts with your dates, not the fish. It covers [every trip Catching Chrome Guide Service runs](/excursions), season by season. It also shows the state closures to plan around and the dates that tend to book first.",
+      },
+      {
+        type: "img",
+        src: "/articles/oregon-fishing-calendar-2027/cover.webp",
+        alt: "Cover graphic for the Oregon fishing calendar 2027 guide, with drawings of a salmon, a shad, a sturgeon and a Dungeness crab",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "Your 2027 Oregon fishing calendar, month by month",
+      },
+      {
+        type: "p",
+        text: "Salmon, steelhead and shad live in the ocean and come back to fresh water to spawn. Each run arrives in its own window, so the right trip changes with the month. [Water temperature and river flow](/spring-chinook) can move a run earlier or later. Treat these dates as a plan, not a promise.",
+      },
+      {
+        type: "img",
+        src: "/articles/oregon-fishing-calendar-2027/fishing-calendar.webp",
+        alt: "Month by month chart of 6 Oregon trips: winter steelhead, spring Chinook, sturgeon, American shad, fall Chinook and ocean crabbing",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "January to April: winter steelhead",
+      },
+      {
+        type: "p",
+        text: "[Winter steelhead trips](/winter-steelhead) run from December to April on Oregon's coastal rivers. These rivers rise and drop quickly with rain, so nobody can name the best week in advance. Captain Ryan checks water levels 1 or 2 days before each trip. If the river cannot be fished, the day is rescheduled.",
+      },
+      {
+        type: "p",
+        text: "This is the most technical trip Catching Chrome runs. If you have never fished, Ryan will usually suggest shad or salmon first. Our [winter steelhead guide](/articles/oregon-winter-steelhead-fishing-guide) explains what the day is like.",
+      },
+      {
+        type: "h2",
+        text: "Mid March to July: spring Chinook, sturgeon and shad",
+      },
+      {
+        type: "p",
+        text: "This is when the calendar gets crowded. From mid May to mid June, 3 fishing trips overlap:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Spring Chinook, mid March to mid June. April and May are the peak. Trips fish the [Willamette, Clackamas, Sandy, McKenzie or Rogue](/spring-chinook), whichever suits your dates. ODFW, the state fish and wildlife agency, forecasts [about 75,000 adult Willamette spring Chinook](https://myodfw.com/node/2094) for 2027. About 58,000 of those should be hatchery fish, up from a forecast of 32,000 a year earlier.",
+          "Sturgeon, May to July. You fish from an anchored boat on the Columbia River, and most of it is catch and release. See [what a sturgeon trip looks like](/articles/columbia-river-sturgeon-fishing-trip).",
+          "American shad, mid May to mid June. This is the shortest season, at about 4 weeks. Our [shad run guide](/articles/columbia-river-shad-run) covers the gear and the timing.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The trip calendar on [our homepage](/) also marks July as the peak for summer Chinook. That run has no trip page of its own, so call to ask what is open.",
+      },
+      {
+        type: "h2",
+        text: "August to October: fall Chinook and coho",
+      },
+      {
+        type: "p",
+        text: "[Fall Chinook trips](/fall-chinook) run from August to October, with the best of it from late August on. Ryan fishes the Columbia plus the Rogue, Umpqua, Wilson, Trask, Nestucca and Nehalem. He picks the water that is fishing best on your dates.",
+      },
+      {
+        type: "p",
+        text: "September dates fill first. If you only have 1 weekend for salmon this year, book this one early. Our homepage calendar puts the coho peak in September and October, so the 2 runs overlap. Not sure which salmon season suits you? Read [spring vs. fall Chinook](/articles/spring-vs-fall-chinook-oregon).",
+      },
+      {
+        type: "h2",
+        text: "November and December: the gap, then steelhead and crab",
+      },
+      {
+        type: "p",
+        text: "November is the quiet month. None of the 5 fishing trips with set seasons runs then, and ocean crabbing is closed. [Ryan's own calendar](/articles/columbia-river-fishing-report-october) still rates coho as good in November, so ask if that is your only free time.",
+      },
+      {
+        type: "p",
+        text: "In December, steelhead trips start again and the ocean reopens for crab. [Dungeness crab trips](/dungeness-crab) have no fixed season on our site, because the state sets the windows. Call to confirm your date.",
+      },
+      {
+        type: "h2",
+        text: "Closures to plan around in 2027",
+      },
+      {
+        type: "p",
+        text: "A closure can shut a stretch of water while the rest of the season stays open. These are the ones that touch our trips:",
+      },
+      {
+        type: "ul",
+        items: [
+          "April 1 to May 15, shad. The Columbia is [closed to shad fishing](https://www.eregulations.com/oregon/fishing/columbia-river-zone) from the Buoy 10 line, at the river mouth, up to Bonneville Dam.",
+          "May 1 to August 31, sturgeon sanctuaries. Sturgeon fishing is [closed in the spawning sanctuaries below the dams](https://myodfw.com/node/2098). Catch and release stays open on the rest of the main river.",
+          "October 16 to November 30, crab. [Ocean crabbing is closed](https://myodfw.com/articles/how-crab). Bays, beaches and piers stay open all year unless a toxin closure applies.",
+        ],
+      },
+      {
+        type: "img",
+        src: "/articles/oregon-fishing-calendar-2027/closures.webp",
+        alt: "Oregon closure dates: shad April 1 to May 15, sturgeon sanctuaries May 1 to August 31 and ocean crab October 16 to November 30",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "Columbia River salmon dates come later. Oregon and Washington set them during the year. For 2026, the [first spring Chinook dates](https://myodfw.com/news/initial-columbia-river-spring-chinook-seasons-set-sturgeon-retention-days-added-dalles-pool) were set on February 19, and more days could be added as the run came in. Check the current rules again close to your trip.",
+      },
+      {
+        type: "h2",
+        text: "Sort your 2027 license first",
+      },
+      {
+        type: "p",
+        text: "An Oregon resident's annual angling license [expires on December 31](https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/988). A 2026 license will not cover a January 2027 trip. What you need depends on the fish:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Salmon, steelhead and sturgeon. You need an angling license and a [Combined Angling Tag](https://www.eregulations.com/oregon/fishing/license-information) at any age. On the Columbia and the rivers that feed it, add a Columbia River Basin Endorsement. Any winter steelhead fishing on the Rogue or the south coast also needs a [Rogue-South Coast Steelhead Validation](https://myodfw.com/articles/rogue-south-coast-steelhead-validation).",
+          "Shad. Guests 12 and older need an angling license. A day spent only on shad needs no tag or endorsement.",
+          "Crab. Guests 12 and older need a shellfish license.",
+        ],
+      },
+      {
+        type: "img",
+        src: "/articles/oregon-fishing-calendar-2027/license-by-trip.webp",
+        alt: "Table of the Oregon license, tag and endorsement needed for salmon, steelhead, sturgeon, shad and crab trips",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "Ages 12 to 17 can use the [$10 Youth License](https://www.eregulations.com/oregon/fishing/license-tag-permit-fees), which covers angling, shellfish and the endorsement but not the tag. Children 11 and under need no license for shad or crab. For salmon, steelhead or sturgeon, they need a [free Youth Angling License and a paid tag](https://www.dfw.state.or.us/resources/licenses_regs/youth.asp). On the Columbia they also need the endorsement, which is [free for them on request](https://www.eregulations.com/oregon/fishing/columbia-river-basin-endorsement). If you hold a Washington license, read [which license works on the Columbia](/articles/oregon-washington-fishing-license-columbia-river).",
+      },
+      {
+        type: "h2",
+        text: "Match the month to your group",
+      },
+      {
+        type: "p",
+        text: "If your dates are flexible, choose by the people coming along:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Kids or first-timers. Shad is the trip we recommend most. [Crab is good for kids too](/articles/dungeness-crab-charter-good-for-kids), because pulling pots keeps them busy.",
+          "Only 1 salmon trip. Choose fall Chinook, and aim for September.",
+          "Salmon for the table. Choose spring Chinook. They carry more fat because they enter fresh water months before they spawn.",
+          "A hard fight. Choose sturgeon, the hardest pull in the river.",
+          "A challenge. Choose winter steelhead, the most technical trip we run.",
+        ],
+      },
+      {
+        type: "img",
+        src: "/articles/oregon-fishing-calendar-2027/which-trip-fits.webp",
+        alt: "Cards matching 6 Catching Chrome trips to different types of guest, from shad for first-timers to winter steelhead for a technical challenge",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the best month to go fishing in Oregon?",
+            a: "It depends on the fish. September is the pick for fall Chinook, and April and May are the peak for spring Chinook. From mid May to mid June you have the most trips to choose from.",
+          },
+          {
+            q: "What can you fish for in Oregon in January?",
+            a: "With Catching Chrome, winter steelhead is the main January trip. The ocean crab season is also open in January, unless a toxin closure applies. Call to check crab dates.",
+          },
+          {
+            q: "How far ahead should I book a 2027 trip?",
+            a: "There is no set lead time, but the calendar fills fast during peak salmon and steelhead runs. A $50 per person deposit holds your date. Read the booking terms on our pricing page for the cancellation rules before you book.",
+          },
+          {
+            q: "What if the weather cancels my trip?",
+            a: "If the captain cancels for weather, river safety or another unforeseen event, you get a full refund or a new date.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Pick your 2027 dates",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome Guide Service launches from the Portland area, St. Helens, Rainier and Hood River, and from Garibaldi on the coast. [Compare the trips](/excursions), [check the current prices](/pricing) and use our [packing checklist](/articles/what-to-bring-guided-fishing-trip-oregon) when the day gets close. Then send your dates and group size through the [contact page](/contact), or call Captain Ryan at (503) 936-9090.",
+      },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
