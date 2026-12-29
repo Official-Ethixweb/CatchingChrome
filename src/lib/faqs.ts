@@ -31,7 +31,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What's your cancellation policy?",
-    a: 'A deposit reserves your date. Cancellations made seven or more days out are fully refundable or reschedulable. Weather calls are made by the captain, safety first, and always come with a rain check.',
+    a: 'A deposit reserves your date. Cancellations made 14 or more days out are fully refundable or reschedulable. Weather calls are made by the captain, safety first, and always come with a rain check.',
   },
   {
     q: 'Are trips kid-friendly?',
