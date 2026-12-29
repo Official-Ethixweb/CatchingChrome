@@ -2465,6 +2465,217 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: "group-fishing-trip-cost-oregon",
+    title: "Group Fishing Trip Cost in Oregon: What to Budget",
+    seoTitle: "Group Fishing Trip Cost in Oregon | Catching Chrome",
+    metaDescription: "What does a group fishing trip cost in Oregon? See the total for 2, 3 or 4 people, trip by trip, plus the deposit, licenses and what is due on the day.",
+    excerpt: "What a group fishing trip in Oregon costs for 2, 3 or 4 people, trip by trip, with the deposit, the licenses each guest needs and what is due on the day.",
+    category: "Trip Prep",
+    date: "2026-12-29",
+    readMins: 5,
+    image: "/Gallery/opt/20230829_122220-scaled-full.webp",
+    imageAlt: "4 anglers holding salmon beside a Catching Chrome River Wild sled on the Columbia River shore",
+    body: [
+      {
+        type: "p",
+        text: "You have 3 friends who want to go fishing, or a family that finally agreed on a weekend. Then somebody asks what it will cost, and all you have is a per person rate. Does that cover the gear? What about licenses? How much do you pay now?",
+      },
+      {
+        type: "p",
+        text: "Group fishing trip cost in Oregon depends on the trip you pick, how many people come and which licenses they need. This guide adds it up for 2, 3 and 4 people, using the rates on our [pricing page](/pricing). We checked these trip prices on December 29, 2026.",
+      },
+      {
+        type: "img",
+        src: "/articles/group-fishing-trip-cost-oregon/cover.webp",
+        alt: "Cover graphic for a guide to group fishing trip cost in Oregon, with 4 anglers in a boat and the Catching Chrome logo",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "What a group fishing trip costs in Oregon, trip by trip",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome charges per person on every trip except shad. Multiply the rate by your headcount and you have the trip price.",
+      },
+      {
+        type: "img",
+        src: "/articles/group-fishing-trip-cost-oregon/price-table.webp",
+        alt: "Table of group fishing trip prices in Oregon for 2, 3 and 4 people, covering salmon, winter steelhead, sturgeon and Dungeness crab",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "ul",
+        items: [
+          "Half day salmon, $150 per person. That is $300 for 2 people, $450 for 3 and $600 for 4. You can book it for [spring Chinook](/spring-chinook) or [fall Chinook](/fall-chinook). Not sure which suits you? Read [spring vs. fall Chinook](/articles/spring-vs-fall-chinook-oregon).",
+          "Full day salmon, $250 per person. That is $500 for 2 people, $750 for 3 and $1,000 for 4.",
+          "Winter steelhead or sturgeon, $250 per person. The totals match a full day of salmon. Our pages list no half day rate for [steelhead](/winter-steelhead) or [sturgeon](/sturgeon).",
+          "Dungeness crab, from $150 per person. Budget at least $300 for 2 people, $450 for 3 or $600 for 4. \"From\" means the price can be higher, so ask for the exact figure for your [crab trip](/dungeness-crab).",
+          "American shad, quoted per group. Call with your headcount and we will quote your [shad trip](/american-shad).",
+        ],
+      },
+      {
+        type: "p",
+        text: "The pricing page does not list a group discount or a child rate. Budget the full rate for everyone, then ask when you call.",
+      },
+      {
+        type: "h2",
+        text: "What the rate covers",
+      },
+      {
+        type: "p",
+        text: "Every trip comes with rods, reels, tackle, bait and safety gear, plus a licensed, insured captain. Your catch is cleaned, filleted and bagged.",
+      },
+      {
+        type: "p",
+        text: "You bring your own food, drinks and clothes for the weather. Our [packing checklist](/articles/what-to-bring-guided-fishing-trip-oregon) covers the rest. If someone in the group is not sure a guide is worth the money, send them [when to hire a guide and when to skip it](/articles/is-a-fishing-guide-worth-it).",
+      },
+      {
+        type: "h2",
+        text: "How many people fit in 1 boat",
+      },
+      {
+        type: "p",
+        text: "Check the seats before you invite anyone else. We run [2 boats](/). The 22-foot River Wild Sled fishes up to 4 anglers. The 18-foot Clackacraft is a drift boat that seats 3.",
+      },
+      {
+        type: "img",
+        src: "/articles/group-fishing-trip-cost-oregon/boats.webp",
+        alt: "Drawing of 2 Oregon guide boats: a 22-foot sled for up to 4 anglers and an 18-foot Clackacraft drift boat for groups of 3",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "This matters most for a group of 4. The drift boat is our pick for winter steelhead, fall Chinook and coho salmon on smaller rivers, and it will not seat all of you. Ask which boat you would be in before you pay the deposit.",
+      },
+      {
+        type: "p",
+        text: "With 5 or more people, the group can be split across boats. We do not publish a price for that, so get a quote for your exact headcount. If the trip is for work, read [how to book a company fishing trip](/articles/how-to-book-company-fishing-trip-oregon) instead.",
+      },
+      {
+        type: "h2",
+        text: "The $50 deposit and what is due on the day",
+      },
+      {
+        type: "p",
+        text: "A $50 per person deposit holds your date. The rest is due on the day of the trip. For 4 people on a full day of salmon, that means $200 at booking and $800 on the day. On a half day, it is $200 and then $400.",
+      },
+      {
+        type: "img",
+        src: "/articles/group-fishing-trip-cost-oregon/deposit-balance.webp",
+        alt: "Bar chart of the deposit and balance for a $250 per person fishing trip: $100 and $400 for 2 people, $150 and $600 for 3, $200 and $800 for 4",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "Under our booking terms, cancel 14 or more days ahead and you get a full refund or a new date. Cancel later than that and you lose the deposit, which is $200 for a group of 4.",
+      },
+      {
+        type: "p",
+        text: "If the captain cancels for weather, river safety or another unforeseen event, you get a full refund or a new date. The [booking terms](/pricing) do not say what happens when only 1 person drops out, so ask before you book.",
+      },
+      {
+        type: "h2",
+        text: "Add licenses to your group budget",
+      },
+      {
+        type: "p",
+        text: "Fishing licenses are not part of the trip price. What each guest needs depends on their age and the fish. These prices come from the [ODFW fee schedule](https://myodfw.com/sites/default/files/2025-11/Rec_License_Fee_Schedule.pdf). ODFW is the state fish and wildlife agency, and its next listed increase is in 2028. You can buy licenses [online through ODFW](https://myodfw.com/articles/how-buy-fishing-license) or from a licensed vendor.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Adults, 1 day: $29. This license covers fishing and shellfish. Oregon residents and visitors pay the same. Daily licenses [include the Combined Angling Tag](https://www.eregulations.com/oregon/fishing/license-information), which you need for salmon, steelhead and sturgeon.",
+          "Ages 12 to 17: $10. The Youth License covers fishing and shellfish. Add a $5 tag for salmon, steelhead or sturgeon.",
+          "Ages 11 and under: $0 for shad or crab. For salmon, steelhead or sturgeon, they need a [free Youth Angling License and a tag](https://www.dfw.state.or.us/resources/licenses_regs/youth.asp). The tag is $5.",
+          "On the Columbia and rivers that feed it: $1 more per adult. That is the daily price of the [Columbia River Basin Endorsement](https://myodfw.com/articles/who-needs-columbia-river-basin-endorsement), an add-on to the license. You need it for salmon, steelhead or sturgeon there. It is free for youth license holders, but they have to ask for it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Only going crabbing? A [shellfish license](https://www.eregulations.com/oregon/fishing/license-tag-permit-fees) costs less than $29. It is $13 a year for Oregon adults and $25 for 3 days for visitors.",
+      },
+      {
+        type: "p",
+        text: "Winter steelhead on the Rogue or the south coast also takes a [steelhead validation](https://myodfw.com/articles/rogue-south-coast-steelhead-validation). To add it to a 1 day license, you need a full ODFW account, not guest checkout. If anyone holds a Washington license, check [which license works on the Columbia](/articles/oregon-washington-fishing-license-columbia-river).",
+      },
+      {
+        type: "h2",
+        text: "An example budget for a family of 4",
+      },
+      {
+        type: "p",
+        text: "Take 2 adults, a 14 year old and a 10 year old on a half day salmon trip. The family is made up, but the rates are the published ones. We priced the licenses for the Columbia and the rivers that feed it.",
+      },
+      {
+        type: "img",
+        src: "/articles/group-fishing-trip-cost-oregon/family-budget.webp",
+        alt: "Example budget for a family of 4 on a half day Oregon salmon trip: $600 for the trip plus $80 for licenses and tags, $680 in total",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "ul",
+        items: [
+          "Trip: 4 people at $150 is $600.",
+          "Adults: 2 licenses at $29 plus 2 endorsements at $1 is $60.",
+          "Age 14: a $10 Youth License plus a $5 tag is $15.",
+          "Age 10: a free youth license plus a $5 tag is $5.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The total is $680. They pay $200 at booking, $80 for licenses before the trip and $400 on the day. Food, travel and a tip are extra.",
+      },
+      {
+        type: "h2",
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Is it cheaper per person if we bring more people?",
+            a: "Not on the published rates. Salmon, steelhead and sturgeon cost the same per person for 2 people or 4. Shad is quoted per group, so ask how the price changes with your headcount.",
+          },
+          {
+            q: "How much should you tip a fishing guide?",
+            a: "It is up to you, and our pricing page does not set an amount. [Orvis](https://www.orvis.com/gratuity-guidelines-for-fishing-guides-and-staff.html), the fishing retailer, suggests about 20% for good service. On a $600 trip that is $120.",
+          },
+          {
+            q: "Do we have to pay for the whole trip up front?",
+            a: "No. You pay $50 per person to hold the date and the balance on the day. We take cash, major credit and debit cards, Venmo and Zelle.",
+          },
+          {
+            q: "Which trip costs the least for a family?",
+            a: "Half day salmon, at $150 per person, and crab, from $150 per person, have the lowest listed rates. Crab can also cost less in licenses, because guests 11 and under need none. See [whether a crab charter is good for kids](/articles/dungeness-crab-charter-good-for-kids).",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Get a price for your group",
+      },
+      {
+        type: "p",
+        text: "Our [2027 fishing calendar](/articles/oregon-fishing-calendar-2027) shows what runs in each month. Send your headcount, everyone's ages and your dates through the [contact page](/contact), and we will get back to you within 24 hours.",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome Guide Service launches from the Portland area, St. Helens, Rainier and Hood River, and from Garibaldi on the coast. Compare [our trips](/excursions), check the [current prices](/pricing), or call Captain Ryan at (503) 936-9090.",
+      },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
