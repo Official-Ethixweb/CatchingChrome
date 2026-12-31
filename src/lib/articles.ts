@@ -2676,6 +2676,200 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: "best-oregon-rivers-winter-steelhead",
+    title: "Best Oregon Rivers for Winter Steelhead, Compared",
+    seoTitle: "Best Oregon Rivers for Winter Steelhead | Catching Chrome",
+    metaDescription: "Wilson, Trask, Nestucca or Nehalem? Compare the best Oregon rivers for winter steelhead by size, access and timing, then pick the right one for your trip.",
+    excerpt: "Wilson, Trask, Nestucca or Nehalem? Compare 4 north coast rivers for winter steelhead by hatchery fish, best month and access, then pick yours.",
+    category: "Steelhead",
+    date: "2026-12-31",
+    readMins: 7,
+    image: "/Gallery/opt/FullSizeRender-full.webp",
+    imageAlt: "A man holding a winter steelhead beside a drift boat on a moody river",
+    body: [
+      {
+        type: "p",
+        text: "You have 1 free weekend this winter and you want to spend it on a steelhead. Then you open the map. The Wilson, the Trask, the Nestucca and the Nehalem all run out of the Coast Range to the north coast. Which one do you drive to?",
+      },
+      {
+        type: "p",
+        text: "The best Oregon rivers for winter steelhead depend on 2 things: whether you want to take a fish home, and how much rain has just fallen. This guide compares all 4 using records from the Oregon Department of Fish and Wildlife (ODFW). We checked the [2027 fishing rules](https://www.eregulations.com/oregon/fishing/northwest-zone) on December 31, 2026.",
+      },
+      {
+        type: "img",
+        src: "/articles/best-oregon-rivers-winter-steelhead/cover.webp",
+        alt: "Cover graphic for a guide to the best Oregon rivers for winter steelhead, with a drift boat in the rain and the Catching Chrome logo",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "h2",
+        text: "The best Oregon rivers for winter steelhead, side by side",
+      },
+      {
+        type: "p",
+        text: "Start with 1 small fin. The adipose fin sits on the back, close to the tail. Hatchery steelhead have it [clipped before release](https://myodfw.com/articles/north-coast-wild-winter-steelhead-broodstock) so anglers can keep them. If the fin is there, the fish is wild, and on these 4 rivers [it has to go back](https://www.eregulations.com/oregon/fishing/northwest-zone).",
+      },
+      {
+        type: "p",
+        text: "So the first question is which rivers get hatchery fish.",
+      },
+      {
+        type: "img",
+        src: "/articles/best-oregon-rivers-winter-steelhead/rivers-table.webp",
+        alt: "Table comparing the Wilson, Nestucca, Trask, main Nehalem and North Fork Nehalem by hatchery releases, best months and river access",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "ul",
+        items: [
+          "Wilson River: the easy one to reach. Highway 6 follows it through the Tillamook State Forest, with [plenty of places to fish from the bank](https://myodfw.com/articles/easy-angling-oregon-northwest-zone). ODFW releases hatchery winter steelhead here. It also calls the lower river a good one for new drift boat rowers.",
+          "Nestucca River: hatchery fish and a long road beside it. The river runs [53 miles](https://www.fws.gov/rivers/river/nestucca) to Nestucca Bay. Each season, ODFW raises about [140,000 young steelhead](https://myodfw.com/articles/north-coast-wild-winter-steelhead-broodstock) for the Nestucca and Three Rivers, a stream that joins it.",
+          "Trask River: go for wild fish. ODFW runs [no hatchery winter steelhead program](https://www.dfw.state.or.us/fish/crp/docs/coastal_multispecies/CMP%20Hatchery%20Program%20Summaries%202014-2024.pdf) on the Trask. Some hatchery fish still turn up, but plan to release what you catch.",
+          "Nehalem River: 2 rivers in 1. ODFW calls the main river [mostly a fishery for wild fish](https://myodfw.com/node/89) that come late. The North Fork is different. It gets hatchery steelhead, and they come early.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Which month is best on each river",
+      },
+      {
+        type: "p",
+        text: "ODFW estimates how many steelhead anglers keep each month. The [2025 numbers](https://www.dfw.state.or.us/resources/fishing/docs/sportcatch/SteelheadByMonthAndWaterbodyCode2025.pdf) show that the rivers do not all peak together.",
+      },
+      {
+        type: "img",
+        src: "/articles/best-oregon-rivers-winter-steelhead/harvest-by-month.webp",
+        alt: "Bar charts of steelhead kept by month in 2025: the Wilson and Trask peaked in March, the Nestucca in January and the North Fork Nehalem in December",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "ul",
+        items: [
+          "North Fork Nehalem: December and January. Anglers kept 360 steelhead in December 2025 and 226 in January 2025. In March the count was 69.",
+          "Nestucca: January through March. It stayed steady, with 397 kept in January, 349 in February and 341 in March.",
+          "Wilson: March. Anglers kept 439 that month. March was also the top month [in 2024](https://www.dfw.state.or.us/resources/fishing/docs/sportcatch/SteelheadByMonthAndWaterbodyCode2024.pdf).",
+          "Trask: March. The count was 107, far below the Wilson. That fits a river with no hatchery winter fish of its own.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Read these numbers with care. They come from [anglers' own reports](https://www.dfw.state.or.us/resources/fishing/sportcatch.asp), and they only count fish that were kept. That helps explain why the main Nehalem below Highway 26 shows just 7 from January through April. Wild fish that were released do not appear. ODFW says wild steelhead on the north coast [peak in February and March](https://myodfw.com/articles/2026-winter-steelhead-roundup).",
+      },
+      {
+        type: "h2",
+        text: "Read the rain before you pick a river",
+      },
+      {
+        type: "p",
+        text: "The right month does not help if the water is wrong. ODFW says the best fishing comes with [good winter flow and some color](https://myodfw.com/articles/2026-winter-steelhead-roundup) in the water. Avoid low, clear water and high, muddy water. Aim for the time when a river starts to rise, or just after it peaks and begins to drop.",
+      },
+      {
+        type: "img",
+        src: "/articles/best-oregon-rivers-winter-steelhead/river-level.webp",
+        alt: "Drawing of a river level after a storm, marking the start of the rise and the start of the drop as good times to fish for winter steelhead",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "p",
+        text: "Size matters here. ODFW notes that smaller streams [clear more quickly](https://dfw.state.or.us/news/2010/january/010710.asp) than larger ones. The Nehalem drains [855 square miles](https://www.tbnep.org/about-the-bays/). The Wilson drains [about 193 and the Trask about 174](https://catalog.data.gov/dataset/wetted-channel-and-bar-features-for-the-nehalem-river-oregon-in-2005). After a big storm, look at the Wilson and Trask first and leave the main Nehalem until last.",
+      },
+      {
+        type: "h2",
+        text: "Boats and bank access",
+      },
+      {
+        type: "p",
+        text: "[State boating rules](https://oregon.public.law/rules/oar_250-020-0308) shape how you fish 3 of these rivers. You cannot run a gas motor on the Wilson above the Sollie Smith Bridge ramp, or on the Trask above Highway 101. On the Nestucca above Cloverdale, no motor of any kind is allowed from November 1 to March 31. A drift boat, which you row, fits all 3 rules.",
+      },
+      {
+        type: "p",
+        text: "You can also fish without a boat. The Nestucca has [many access points](https://www.blm.gov/visit/search-details/15093/2) along its back country byway. The Trask has [river access at the county campground](https://www.tillamookcounty.gov/1505/Trask-River-County-Campground). On the North Fork Nehalem, the banks at [Nehalem Hatchery](https://myodfw.com/articles/easy-angling-oregon-northwest-zone) are popular, so expect company.",
+      },
+      {
+        type: "h2",
+        text: "Which river fits your trip",
+      },
+      {
+        type: "img",
+        src: "/articles/best-oregon-rivers-winter-steelhead/which-river.webp",
+        alt: "Cards matching Oregon steelhead rivers to 4 goals: taking a fish home, going early, releasing wild fish and fishing after heavy rain",
+        width: 1600,
+        height: 900,
+        graphic: true,
+      },
+      {
+        type: "ul",
+        items: [
+          "You want a fish for dinner. Try the Wilson or the Nestucca from January to early April.",
+          "You can only go in December. Pick the North Fork Nehalem. On the Wilson and Nestucca, hatchery fish [only start to arrive in late December](https://myodfw.com/articles/north-coast-wild-winter-steelhead-broodstock).",
+          "You want a wild fish and are happy to release it. Fish the Trask or the main Nehalem in February or March.",
+          "It has just rained hard. Check the Wilson and the Trask first.",
+        ],
+      },
+      {
+        type: "p",
+        text: "On a guided trip, you do not have to choose. Captain Ryan [checks water levels 1 or 2 days before](/articles/oregon-winter-steelhead-fishing-guide) and picks the coastal river that is in shape. Ask him which rivers are likely on your dates. If you have never fished before, he will [usually suggest shad or salmon first](/articles/oregon-fishing-calendar-2027), because steelhead is the most technical trip we run.",
+      },
+      {
+        type: "h2",
+        text: "Licenses for these 4 rivers",
+      },
+      {
+        type: "p",
+        text: "Every angler needs a [Combined Angling Tag](https://www.eregulations.com/oregon/fishing/license-information) for steelhead, at any age. Anyone 12 or older also needs a fishing license. Daily licenses include the tag. Children 11 and under need a [free Youth Angling License](https://www.dfw.state.or.us/resources/licenses_regs/youth.asp) with their tag. None of these rivers flows into the Columbia, so you do not need the Columbia River Basin Endorsement. A Washington license [does not work on coastal rivers](/articles/oregon-washington-fishing-license-columbia-river).",
+      },
+      {
+        type: "p",
+        text: "Rules can change during the season, so check [ODFW's regulation updates](https://myodfw.com/articles/regulation-updates) before you go.",
+      },
+      {
+        type: "h2",
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the best month for winter steelhead in Oregon?",
+            a: "On these north coast rivers, February and March are the best bets. Wild fish peak then, and the Wilson and Nestucca still have hatchery fish. For December, choose the North Fork Nehalem.",
+          },
+          {
+            q: "Can you keep a wild steelhead in Oregon?",
+            a: "Not on these 4 rivers. In the Northwest Zone, only [Big Elk Creek and the Salmon River](https://www.eregulations.com/oregon/fishing/northwest-zone) allow it, with a limit of 1 a day and 3 a year. The daily limit is 2 adult salmon or steelhead, and on these rivers the steelhead must be hatchery fish.",
+          },
+          {
+            q: "Do you need a boat to fish the Wilson River?",
+            a: "No. ODFW lists [pullouts along Highway 6](https://myodfw.com/articles/easy-angling-oregon-northwest-zone), including Mills Bridge, Kansas Creek Bridge and Fall Creek.",
+          },
+          {
+            q: "What if the river is too high on my trip day?",
+            a: "If the captain cancels for weather or river safety, you get a [full refund or a new date](/pricing).",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Plan your winter steelhead trip",
+      },
+      {
+        type: "p",
+        text: "Our [winter steelhead trips](/winter-steelhead) run from December to April and cost [$250 per person](/pricing), with a $50 per person deposit to hold your date. Rods, tackle, bait and safety gear are included. See [what your group will pay](/articles/group-fishing-trip-cost-oregon) and [what to bring](/articles/what-to-bring-guided-fishing-trip-oregon).",
+      },
+      {
+        type: "p",
+        text: "Catching Chrome Guide Service launches from the Portland area, St. Helens, Rainier and Hood River, and from Garibaldi on the coast. Send your dates through the [contact page](/contact), or call Captain Ryan at (503) 936-9090.",
+      },
+    ],
+  },
 ]
 
 export function getArticle(slug: string): Article | undefined {
